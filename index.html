@@ -1,0 +1,622 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Innovación y Tendencias Educativas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+:root{
+--azul:#1E3A8A;
+--celeste:#2563EB;
+--cian:#06B6D4;
+--gris:#F1F5F9;
+--oscuro:#0F172A;
+--verde:#10B981;
+}
+
+body{
+background:var(--gris);
+color:#333;
+}
+
+/* MENÚ */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(15,23,42,.95);
+backdrop-filter:blur(8px);
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+padding:18px;
+transition:.3s;
+font-size:.95rem;
+}
+
+nav a:hover{
+background:var(--celeste);
+}
+
+/* PORTADA */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+color:white;
+padding:20px;
+
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80');
+
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:4rem;
+animation:fadeUp 1.5s ease;
+}
+
+.hero p{
+max-width:800px;
+font-size:1.2rem;
+margin-top:20px;
+}
+
+.btn{
+margin-top:30px;
+padding:15px 30px;
+background:var(--cian);
+border-radius:30px;
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+.btn:hover{
+background:var(--celeste);
+}
+
+/* SECCIONES */
+
+section{
+padding:90px 8%;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+color:var(--azul);
+font-size:2.3rem;
+}
+
+/* TARJETAS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:var(--celeste);
+margin-bottom:10px;
+}
+
+/* INFOGRAFÍA */
+
+.infografia{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.info{
+background:linear-gradient(135deg,var(--celeste),var(--cian));
+color:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+}
+
+/* TABLA */
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+margin-top:20px;
+}
+
+th{
+background:var(--azul);
+color:white;
+}
+
+td,th{
+padding:15px;
+border:1px solid #ddd;
+text-align:center;
+}
+
+/* MULTIMEDIA */
+
+.media{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+}
+
+iframe{
+width:100%;
+height:250px;
+border:none;
+border-radius:12px;
+}
+
+/* ESCAPE ROOM */
+
+.escape{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+text-align:center;
+}
+
+.escape input{
+padding:12px;
+width:250px;
+margin:15px;
+}
+
+.escape button{
+padding:12px 25px;
+background:var(--verde);
+border:none;
+border-radius:10px;
+color:white;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+background:var(--oscuro);
+color:white;
+text-align:center;
+padding:30px;
+}
+
+/* ANIMACIONES */
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.reveal{
+animation:fadeUp 1s ease;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.5rem;
+}
+
+.hero p{
+font-size:1rem;
+}
+
+h2{
+font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#introduccion">Introducción</a>
+<a href="#ia">IA</a>
+<a href="#ra">RA</a>
+<a href="#rv">RV</a>
+<a href="#gamificacion">Gamificación</a>
+<a href="#tendencias">Tendencias</a>
+<a href="#recursos">Recursos</a>
+<a href="#escape">Escape Room</a>
+<a href="#conclusion">Conclusiones</a>
+</nav>
+</header>
+
+<section class="hero" id="inicio">
+
+<h1>Innovación y Tendencias</h1>
+
+<p>
+Las tecnologías emergentes están transformando la educación,
+permitiendo experiencias más personalizadas, inmersivas y significativas.
+</p>
+
+<a href="#introduccion" class="btn">
+Explorar Contenido
+</a>
+
+</section>
+
+<section id="introduccion">
+
+<h2>Introducción</h2>
+
+<p>
+La innovación educativa implica la incorporación de nuevas metodologías,
+herramientas digitales y tecnologías emergentes para mejorar los procesos
+de enseñanza y aprendizaje.
+</p>
+
+<br>
+
+<div class="infografia">
+
+<div class="info">
+<h3>Inteligencia Artificial</h3>
+<p>Personalización y automatización.</p>
+</div>
+
+<div class="info">
+<h3>Realidad Aumentada</h3>
+<p>Objetos digitales en el mundo real.</p>
+</div>
+
+<div class="info">
+<h3>Realidad Virtual</h3>
+<p>Experiencias inmersivas.</p>
+</div>
+
+<div class="info">
+<h3>Gamificación</h3>
+<p>Aprender mediante dinámicas de juego.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="ia">
+
+<h2>Inteligencia Artificial</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>¿Qué es?</h3>
+<p>Sistemas capaces de aprender, analizar datos y tomar decisiones.</p>
+</div>
+
+<div class="card">
+<h3>Aplicaciones</h3>
+<p>Tutores virtuales, asistentes inteligentes y evaluación automática.</p>
+</div>
+
+<div class="card">
+<h3>Beneficios</h3>
+<p>Aprendizaje personalizado y optimización del tiempo docente.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="ra">
+
+<h2>Realidad Aumentada</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Visualización 3D</h3>
+<p>Modelos interactivos de órganos, moléculas y monumentos.</p>
+</div>
+
+<div class="card">
+<h3>Aprendizaje Activo</h3>
+<p>Mayor participación y comprensión.</p>
+</div>
+
+<div class="card">
+<h3>Ejemplos</h3>
+<p>Google Lens, Merge Cube y aplicaciones educativas.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="rv">
+
+<h2>Realidad Virtual</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Inmersión Total</h3>
+<p>Entornos digitales simulados.</p>
+</div>
+
+<div class="card">
+<h3>Laboratorios Virtuales</h3>
+<p>Experimentación segura y accesible.</p>
+</div>
+
+<div class="card">
+<h3>Viajes Educativos</h3>
+<p>Exploración de lugares históricos y científicos.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gamificacion">
+
+<h2>Gamificación</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Puntos y Niveles</h3>
+<p>Reconocimiento del progreso.</p>
+</div>
+
+<div class="card">
+<h3>Misiones</h3>
+<p>Resolución de desafíos y problemas.</p>
+</div>
+
+<div class="card">
+<h3>Motivación</h3>
+<p>Aumenta la participación y el compromiso.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Cuadro Comparativo</h2>
+
+<table>
+
+<tr>
+<th>Tecnología</th>
+<th>Objetivo</th>
+<th>Interacción</th>
+<th>Uso Educativo</th>
+</tr>
+
+<tr>
+<td>IA</td>
+<td>Personalizar</td>
+<td>Alta</td>
+<td>Tutores inteligentes</td>
+</tr>
+
+<tr>
+<td>RA</td>
+<td>Visualizar</td>
+<td>Media-Alta</td>
+<td>Modelos 3D</td>
+</tr>
+
+<tr>
+<td>RV</td>
+<td>Inmersión</td>
+<td>Muy Alta</td>
+<td>Simulaciones</td>
+</tr>
+
+<tr>
+<td>Gamificación</td>
+<td>Motivar</td>
+<td>Alta</td>
+<td>Retos y misiones</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="tendencias">
+
+<h2>Tendencias Educativas Emergentes</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Microlearning</h3>
+<p>Aprendizaje en cápsulas breves.</p>
+</div>
+
+<div class="card">
+<h3>Analítica de Aprendizaje</h3>
+<p>Uso de datos para mejorar decisiones educativas.</p>
+</div>
+
+<div class="card">
+<h3>Educación Híbrida</h3>
+<p>Combinación de presencialidad y virtualidad.</p>
+</div>
+
+<div class="card">
+<h3>Metaverso Educativo</h3>
+<p>Espacios virtuales colaborativos.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="recursos">
+
+<h2>Recursos Multimedia</h2>
+
+<div class="media">
+
+<div>
+<h3>Video</h3>
+<iframe src="https://www.youtube.com/embed/2ePf9rue1Ao"></iframe>
+</div>
+
+<div>
+<h3>Podcast</h3>
+<iframe src="https://open.spotify.com/embed/show/5CfCWKI5pZ28U0uOzXkDHe"></iframe>
+</div>
+
+<div>
+<h3>Presentación</h3>
+<iframe src="https://docs.google.com/presentation"></iframe>
+</div>
+
+</div>
+
+</section>
+
+<section id="escape">
+
+<h2>Escape Room Educativo</h2>
+
+<div class="escape">
+
+<h3>Desafío 1</h3>
+
+<p>
+¿Qué tecnología combina elementos virtuales con el mundo real?
+</p>
+
+<input type="text" id="respuesta">
+
+<br>
+
+<button onclick="resolver()">
+Comprobar
+</button>
+
+<p id="resultado"></p>
+
+</div>
+
+</section>
+
+<section id="conclusion">
+
+<h2>Conclusiones</h2>
+
+<p>
+La innovación tecnológica representa una oportunidad para transformar
+la educación mediante experiencias más inclusivas, personalizadas y
+motivadoras. El uso responsable de la Inteligencia Artificial, la
+Realidad Aumentada, la Realidad Virtual y la Gamificación favorece el
+desarrollo de competencias necesarias para el siglo XXI.
+</p>
+
+</section>
+
+<footer>
+
+<h3>Innovación y Tendencias Educativas</h3>
+<p>Proyecto educativo interactivo para estudiantes y docentes.</p>
+
+</footer>
+
+<script>
+
+function resolver(){
+
+let respuesta =
+document.getElementById("respuesta")
+.value.toLowerCase();
+
+let resultado =
+document.getElementById("resultado");
+
+if(
+respuesta.includes("realidad aumentada")
+|| respuesta=="ra"
+){
+
+resultado.innerHTML=
+"✅ Correcto. Has superado el desafío.";
+
+resultado.style.color="green";
+
+}else{
+
+resultado.innerHTML=
+"❌ Respuesta incorrecta. Intenta nuevamente.";
+
+resultado.style.color="red";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
+```
